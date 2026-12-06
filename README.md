@@ -10,24 +10,25 @@ KoreKau（コレカウ）は、シンプルな買い物リスト管理アプリ�
 <img width="45%" alt="summary" src="https://github.com/Benjuwan/korekau/assets/90702379/2ec5095e-93d9-45f5-b406-8704ad472ff9">
 
 ## 技術構成
-- @tailwindcss/vite@4.3.4
+- @eslint-react/eslint-plugin@5.30.8
+- @eslint/js@10.0.1
+- @tailwindcss/vite@4.3.5
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
+- @types/react@19.3.3
 - @types/uuid@10.0.0
-- @typescript-eslint/eslint-plugin@8.72.1
-- @typescript-eslint/parser@8.72.1
-- @vitejs/plugin-react@6.2.1
+- @vitejs/plugin-react@6.3.1
 - eslint-plugin-react-hooks@7.1.1
-- eslint-plugin-react-refresh@0.5.7
-- eslint-plugin-react@7.37.5
-- eslint@9.39.5
-- jotai@3.0.1
+- eslint-plugin-react-refresh@0.5.8
+- eslint@10.16.0
+- globals@17.15.0
+- jotai@3.1.0
 - react-dom@19.3.1
 - react@19.3.1
-- tailwindcss@4.3.4
+- tailwindcss@4.3.5
+- typescript-eslint@8.74.0
 - typescript@6.0.3
 - uuid@14.0.3
-- vite@8.3.5
+- vite@8.4.1
 
 ## 概要
 `localStorage`を使って登録データ（買うものリスト、カレンダーのスケジュール、ゴミ出し日）の保存を行っています。<br />そのため **（一度もアクセスせずに）1週間ほど過ぎると登録内容はリセット（全削除）** されます。<br />
